@@ -3,5 +3,5 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/kla-fix-2/',
+ base: '/KLA-FIX-2/',
 })
